@@ -52,6 +52,7 @@ public class PlayerController : MonoBehaviour
             isOnGround = false;
             animator.SetTrigger("Jump_trig");
             fxDirt.Stop();
+            audioSource.PlayOneShot(audioJump);
         }
     }
 
@@ -71,7 +72,7 @@ public class PlayerController : MonoBehaviour
             fxDirt.Stop();
             Instantiate(fxExplosionPrefab, transform.position, Quaternion.identity);
             audioSource.PlayOneShot(audioCrash);
-            audioSource.PlayOneShot(audioJump);
+           
         }
     }
 }
